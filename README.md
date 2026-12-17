@@ -1,9 +1,6 @@
 ## Hi there 👋
 
 <!--
-**aklil5/aklil5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
@@ -11,7 +8,6 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
-- 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
 # Hi there, I'm Aklile Zewdu 👋
@@ -26,7 +22,7 @@ I build responsive, full-stack web applications—from clean React front ends to
 - 🎓 **Education:** B.Sc. in Software Engineering at Adama Science and Technology University (2024 – 2029)
 - 💻 **Focus:** Full-stack web development (React, Node.js, Express, PostgreSQL/MySQL)
 - 📈 **Currently Exploring:** Digital marketing fundamentals (learning how products reach and grow with real users) & cloud/backend architecture
-- 📫 **Reach me:** [tirusaklil@gmail.com](mailto:tirusaklil@gmail.com) | [LinkedIn](https://www.linkedin.com/) *(replace with your LinkedIn URL)*
+- 📫 **Reach me:** [tirusaklil@gmail.com](mailto:tirusaklil@gmail.com) | [LinkedIn](https://www.linkedin.com/in/aklile-zewdu/) 
 
 ---
 
@@ -56,13 +52,13 @@ I build responsive, full-stack web applications—from clean React front ends to
 
 ### ✨ Featured Projects
 
-- **[Phonofilm (Movie-Streaming Website)](#)** — *React, React Router, Axios, TMDB API*  
+- **[Phonofilm (Movie-Streaming Website)](https://github.com/aklil5/Movie-Streamer)** — *React, React Router, Axios, TMDB API*  
   Responsive movie and TV streaming interface featuring a sliding banner, category tabs (Movie, TV Show, Anime, Asian), horizontal poster rows, and dynamic title detail pages with trailers, cast, and similar titles. Deployed on GitHub Pages.
 
-- **[Apple.com Clone](#)** — *React, HTML5, CSS3, JavaScript*  
+- **[Apple.com Clone](https://github.com/aklil5/Apple-React)** — *React, HTML5, CSS3, JavaScript*  
   React-based recreation of the Apple.com home page featuring a responsive navigation bar, product sections, footer, and dynamic routing for product and content pages.
 
-- **[Gym Management System](#)** — *Academic Group Project | SRS & UML*  
+- **[Gym Management System](https://github.com/aklil5/Golden-Time-Gym-Management-System)** — *Academic Group Project | SRS & UML*  
   Co-authored the full software requirements specification (23 functional requirements, non-functional requirements, and use cases) and designed UML models (use case, class, sequence, and deployment) for a Python and SQLite implementation.
 
 ---
